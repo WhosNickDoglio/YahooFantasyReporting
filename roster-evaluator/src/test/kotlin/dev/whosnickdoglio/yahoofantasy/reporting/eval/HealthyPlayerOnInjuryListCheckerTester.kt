@@ -1,4 +1,4 @@
-// Copyright (C) 2025 Nicholas Doglio
+// Copyright (C) 2026 Nicholas Doglio
 // SPDX-License-Identifier: MIT
 package dev.whosnickdoglio.yahoofantasy.reporting.eval
 
@@ -15,7 +15,7 @@ class HealthyPlayerOnInjuryListCheckerTester {
 
     @Test
     fun `injury list is empty`() {
-        val result = checker.check(listOf())
+        val result = checker.check(emptyList())
         assertThat(result).isNull()
     }
 
